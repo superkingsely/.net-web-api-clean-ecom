@@ -1,0 +1,1 @@
+dotnet new class -n CreateProduct -o src/Application/DTOs/Product
